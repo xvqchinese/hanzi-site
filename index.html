@@ -51,7 +51,7 @@
   .sec-desc{margin-top:12px;color:var(--sub);font-size:15px;max-width:46em;}
 
   /* ===== 三平台下载 ===== */
-  .platforms{display:grid;grid-template-columns:repeat(3,1fr);gap:22px;}
+  .platforms{display:grid;grid-template-columns:repeat(2,1fr);gap:22px;}
   .plat{background:var(--paper-2);border:1px solid var(--line);border-radius:var(--radius);
     padding:28px 26px;display:flex;flex-direction:column;}
   .plat-top{display:flex;align-items:center;gap:10px;margin-bottom:6px;}
@@ -143,7 +143,7 @@
     <div>
       <span class="eyebrow">识字专家</span>
       <h1>一笔一画，<br>认准<span>每一个字</span></h1>
-      <p class="lead">汉字先生按音（含声调）与字、词严格对应出候选——不联想、不补全、不凑字。Mac、安卓、iPhone 三端同一套规则。</p>
+      <p class="lead">汉字先生按音（含声调）与字、词严格对应出候选——不联想、不补全、不凑字。Mac、Windows、安卓、iPhone 四端同一套规则。</p>
       <div class="rules">
         <span class="rule">音与字一一对应</span>
         <span class="rule">零联想</span>
@@ -163,7 +163,7 @@
     <div class="sec-head">
       <div class="sec-kicker">下载</div>
       <h2>全平台下载</h2>
-      <p class="sec-desc">选择你的设备。三个版本共用同一套编码规则，输入习惯完全一致。</p>
+      <p class="sec-desc">选择你的设备。四个版本共用同一套编码规则，输入习惯完全一致。</p>
     </div>
 
     <div class="platforms">
@@ -183,6 +183,24 @@
           <a class="btn btn-ghost small" href="#install">安装说明</a>
         </div>
         <div class="badge-line"><span class="dot"></span>Developer ID 签名 · Apple 公证通过</div>
+      </article>
+
+      <article class="plat">
+        <div class="plat-top">
+          <span class="plat-icon"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M3 5.5l7.5-1v7H3v-6zm9-1.2L21 3v8.5h-9V4.3zM3 13h7.5v7L3 18.5V13zm9 0h9v8.5L12 20V13z"/></svg></span>
+          <div><h3>Windows PC 版</h3><div class="device">PC · 2007 年首发 · 2.0</div></div>
+        </div>
+        <dl class="meta">
+          <dt>版本</dt><dd>2.0 免注册版（原「鼎氏输入法」）</dd>
+          <dt>大小</dt><dd>约 17.3 MB</dd>
+          <dt>系统</dt><dd>Windows 7 / 8 / 10 / 11</dd>
+          <dt>形态</dt><dd>经典桌面输入法 · 装完即用</dd>
+        </dl>
+        <div class="plat-btns">
+          <a class="btn btn-primary" href="https://www.xvqchinese.com/down/HZXS_PC_Setup.exe" download>下载 PC 版</a>
+          <a class="btn btn-ghost small" href="pc/index.html">版本说明</a>
+        </div>
+        <div class="badge-line"><span class="dot"></span>老程序最稳 · 免费使用</div>
       </article>
 
       <article class="plat">
@@ -238,7 +256,7 @@
       <article class="card">
         <div class="card-tag">软件 · 汉字先生</div>
         <h3>汉字先生</h3>
-        <div class="en">macOS 输入法 · 安卓版 · iPhone 版</div>
+        <div class="en">macOS 输入法 · Windows PC 版 · 安卓版 · iPhone 版</div>
         <p>以“音—字严格对应”为核心的识字工具，三端同一套编码，输入习惯不用重新学。</p>
         <ul>
           <li>带调母编码：<b>v</b> 三声、<b>x</b> 二声、<b>q</b> 四声，无调母按一声</li>
