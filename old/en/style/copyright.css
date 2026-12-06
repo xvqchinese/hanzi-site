@@ -1,0 +1,116 @@
+*{
+	padding:0px;
+	margin:0px;
+}
+html{
+	background:#FFF;
+}
+body{
+	font:12px Verdana,Arial,Tahoma;
+}
+img{
+	border:none;
+}
+h1{ font-size:21px; color:#0F4E0F;}
+h2{ font-size:18px;}
+a{
+	color:#256EB1;
+	text-decoration:none;
+}
+a:hover{
+	color:#ba2636;
+	text-decoration:underline;
+}
+ul{
+	list-style:none;
+}
+input,select,button{
+	font:12px Verdana,Arial,Tahoma;
+	vertical-align:middle;
+}
+.center{
+	margin:0px auto;
+}
+.clear{
+	overflow:hidden;
+}
+/*header开始*/
+#headerOut{ border-bottom:1px dashed #ccc; width:100%; }
+#header{ width:978px; overflow:hidden; margin:16px auto 8px;}
+#logo{ width:249px; height:81px; float:left;}
+#navMenu {
+	float:left;
+	width:330px;
+	height:80px;
+	margin:auto 10px;
+}
+#navMenu li {
+	float:left;
+	width:100px;
+	height:70px;
+}
+ul#navMenu li#navMenu_1{width:105px;}ul#navMenu li#navMenu_2{width:75px;}ul#navMenu li#navMenu_3{width:65px;}ul#navMenu li#navMenu_4{width:75px;}
+#navMenu_1 a {
+	width:105px;
+	height:80px;
+	background: url(../images/menu_content.jpg) no-repeat scroll 0 0 transparent;
+	display:block;
+	text-indent:-999px;
+}
+#navMenu_2 a {
+	width:75px;
+	height:80px;
+	background: url(../images/menu_content.jpg) no-repeat scroll -100px 0 transparent;
+	display:block;
+	text-indent:-999px;
+}
+#navMenu_3 a {
+	width:65px;
+	height:80px;
+	background: url(../images/menu_content.jpg) no-repeat scroll -180px 0 transparent;
+	display:block;
+	text-indent:-999px;
+}
+#navMenu_4 a {
+	width:75px;
+	height:80px;
+	background: url(../images/menu_content.jpg) no-repeat scroll -240px 0 transparent;
+	display:block;
+	text-indent:-999px;
+}
+/*header结束*/
+#main{ overflow:hidden; width:978px; margin:16px auto;}
+#content{ width:100%; overflow:hidden;}
+#entry{ width:100%;overflow:hidden;line-height:36px;border-bottom:1px solid #ccc;}
+#entry h1{ display:inline; float:left;}
+#entry ul{ float:left; text-align:center; }
+#entry ul li{ float:left; width:45px;background: url(../images/news_ico.jpg) no-repeat scroll 10px 15px transparent; padding-left:16px; margin-right:8px;}
+#entry ul li a{ font-size:14px; font-weight:bold;}
+#content #post{ width:100%; margin:16px auto; }
+div#content div#post h2{ line-height:24px; height:24px; margin:16px auto; text-indent:28px;}
+#content #post ul{border-bottom:1px dashed #999; padding:12px 48px;}
+#content #post ul li{margin:12px 8px;}
+#post p {
+    font-size: 14px;
+    line-height: 24px;
+    margin: 16px auto;
+    padding: 0 15px;
+    text-align: justify;
+    text-indent: 16px;
+}
+/*Footer开始*/
+ #footer{width:100%;border-top: 1px solid #C1D5DC; padding-top:15px; color:#666;}
+ #footerIn{ margin: 0 auto;
+    position: relative;
+    width: 872px; text-align:center; letter-spacing:0.2em;
+ }
+#footerIn p{ margin-top:10px;}
+/*Footer结束*/
+#language {
+    height: 20px;
+    line-height: 20px;
+    margin-left: 818px;
+    width: 160px;
+	margin-top:8px;
+	_margin-top:-35px;
+}

@@ -1,0 +1,122 @@
+*{
+	padding:0px;
+	margin:0px;
+}
+html{
+	background:#FFF;
+}
+body{
+	font:12px Verdana,Arial,Tahoma;
+}
+img{
+	border:none;
+}
+h1{ font-size:24px;}
+h2{ font-size:18px;}
+a{
+	color:#256EB1;
+	text-decoration:none;
+}
+a:hover{
+	color:#ba2636;
+	text-decoration:underline;
+}
+ul{
+	list-style:none;
+}
+input,select,button{
+	font:12px Verdana,Arial,Tahoma;
+	vertical-align:middle;
+}
+.center{
+	margin:0px auto;
+}
+.clear{
+	overflow:hidden;
+}
+/*header开始*/
+#headerOut{ border-bottom:1px dashed #ccc; width:100%; }
+#header{ width:978px; overflow:hidden; margin:16px auto 8px;}
+#logo{ width:249px; height:81px; float:left;}
+#navMenu {
+	float:left;
+	width:330px;
+	height:80px;
+	margin:auto 10px;
+}
+#navMenu li {
+	float:left;
+	width:100px;
+	height:70px;
+}
+ul#navMenu li#navMenu_1{width:105px;}ul#navMenu li#navMenu_2{width:75px;}ul#navMenu li#navMenu_3{width:65px;}ul#navMenu li#navMenu_4{width:75px;}
+#navMenu_1 a {
+	width:105px;
+	height:80px;
+	background: url(../images/menu_content.jpg) no-repeat scroll 0 0 transparent;
+	display:block;
+	text-indent:-999px;
+}
+#navMenu_2 a {
+	width:75px;
+	height:80px;
+	background: url(../images/menu_content.jpg) no-repeat scroll -100px 0 transparent;
+	display:block;
+	text-indent:-999px;
+}
+#navMenu_3 a {
+	width:65px;
+	height:80px;
+	background: url(../images/menu_content.jpg) no-repeat scroll -180px 0 transparent;
+	display:block;
+	text-indent:-999px;
+}
+#navMenu_4 a {
+	width:75px;
+	height:80px;
+	background: url(../images/menu_content.jpg) no-repeat scroll -240px 0 transparent;
+	display:block;
+	text-indent:-999px;
+}
+/*header结束*/
+#main{ overflow:hidden; width:978px; margin:16px auto;}
+#content{ width:642px; float:left; overflow:hidden;}
+#post { padding:16px 0;}
+#post h1{ color:#0f4e0f; margin:8px auto; height:32px; line-height:32px;font-weight:bold;}
+#post p{ margin:8px auto; padding:0 15px; text-align:justify; font-size:12px; text-indent:16px;line-height:22px;}div#post ul { width:630px; margin:0 auto; display:block; overflow:hidden; }
+div#post ul li{ float:left; width:628px;  margin:6px auto;border-bottom:#ccc 1px solid; padding:8px 0;}
+html body.learning div#main div#content div#post ul li p.more{ width:120px; float:right; margin:0; text-align:right}
+div#post ul li img{float:left; width:125px; height:90px;border:#ccc 2px solid; margin:8px; padding:4px;}
+div#post ul li img#mingshi_2{ width:125px; height:152px;}
+div#post ul li h4{ width:440px; float:left; height:28px; line-height:28px; font-size:14px; margin-top:4px; color:#0F4E0F;} 
+div#post ul li  p{ width:440px; float:left; text-align:justify; text-indent:14px; margin-top:8px; line-height:18px;}
+#sidebar{ width:306px; margin-left:30px; float:left;}
+#sidebar h2{ color:#0f4e0f; margin:8px auto; height:24px; line-height:24px;font-weight:bold;}
+#news li {
+	line-height:22px;
+	background: url(../images/news_ico.jpg) no-repeat scroll 4px 8px transparent;
+	padding-left:16px;
+}
+#list{ margin-top: 24px;}
+#list li{margin-bottom:14px;}
+#lea_1 a{width: 263px;height: 42px;background: url(../images/learning_menu.jpg) no-repeat scroll 0 0 transparent;  display:block; text-indent:-999px;}
+#lea_2  a{width: 263px;height: 42px;background: url(../images/learning_menu.jpg) no-repeat scroll 0 -50px transparent;  display:block; text-indent:-999px;}
+#lea_3  a{width: 263px;height: 42px;background: url(../images/learning_menu.jpg) no-repeat scroll 0 -106px transparent;  display:block; text-indent:-999px;}
+#lea_4  a{width: 263px;height: 42px;background: url(../images/learning_menu.jpg) no-repeat scroll 0 -170px transparent;  display:block; text-indent:-999px;}
+#lea_5  a{width: 263px;height: 42px;background: url(../images/learning_menu.jpg) no-repeat scroll 0 -226px transparent;  display:block; text-indent:-999px;}
+/*Footer开始*/
+ #footer{width:100%;border-top: 1px solid #C1D5DC; padding-top:15px; color:#666;}
+ #footerIn{ margin: 0 auto;
+    position: relative;
+    width: 872px; text-align:center; letter-spacing:0.2em;
+ }
+#footerIn p{ margin-top:10px;}
+/*Footer结束*/
+#language {
+    height: 20px;
+    line-height: 20px;
+    margin-left: 818px;
+    width: 160px;
+	margin-top:8px;
+	_margin-top:-35px;
+}

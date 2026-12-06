@@ -1,0 +1,516 @@
+﻿<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml">
+<head>
+<meta http-equiv="Content-Type" content="text/html; charset=utf-8"/>
+    <title>鼎氏国学经典——千字文</title>
+    <style type="text/css">
+        html,body,p,h1,h2,h3,h4,h5,h6,form,input,textarea,select,button,fieldset,legend,img,ul,ol,li,dl,dt,dd,th,td,pre,blockquote{margin:0;padding:0}
+a{text-decoration:none;color:#040404;blr:expression(this.onFocus=this.blur())}/*去掉a标签的虚线框，避免出现奇怪的选中区域*/
+html{height:100%;-webkit-text-size-adjust:100%;-ms-text-size-adjust:100%;-webkit-font-smoothing:antialiased}
+body{background-color:#fff;color:#040404;min-height:100%;height:auto!important;height:100%}
+body,button,input,select,textarea,h1,h2,h3,h4,h5,h6{font:14px "微软雅黑","Microsoft Yahei",arial,simhei}
+table{border-collapse:collapse;border-spacing:0}
+img,fieldset{border:0;vertical-align:middle}
+ul,li,ol{list-style:none}
+em,i{font-style:normal}
+iframe{display:block}
+.clear{display:block;overflow:hidden;clear:both;height:0;line-height:0;font-size:0;}
+.cont{width:1200px;margin:0px auto;}
+.textcent{ text-align:center}
+
+.head {height: 70px;width: 100%;}
+.yanse{ background:#be4355; width:50%; position: absolute;  right:0px;z-index:-1px; float:right;height:70px }
+.head-left {float:left;height: 0px;width: 400px;position:relative;
+        }
+/*nav导航盒子*/
+.nav{width:700px;height:54px;line-height:54px;text-align:center;font-size:16px;position:relative;background:#6E5630;
+padding-top:16px;  padding-left:150px;float:right; font-weight:bold; font-family:"微软雅黑";z-index:1000
+        }
+/*nav-main*/
+ul.nav-main{width:100%;height:100%;list-style-type:none}
+ul.nav-main span{display:inline-block;margin-left:18px;width:12px;height:9px; background:url(images/sj1.png) no-repeat center center}
+
+/*图标向上旋转*/
+.hover-up{transition-duration:.5s;transform:rotate(180deg);-webkit-transform:rotate(180deg); }
+/*图标向下旋转*/
+.hover-down{transition-duration:.5s;transform:rotate(0);-webkit-transform:rotate(0)}
+/*导航条设置*/
+ul.nav-main>li{width:133px;height:100%;display:block;float:left;color:#fff;margin-right:1px;cursor:pointer}
+ul.nav-main>li:hover{background:#fff ; color:#be4355 }
+ul.nav-main>li:hover span{ background:url(images/sg3.jpg)  no-repeat center center; z-index:100000 }
+/*隐藏盒子设置*/
+div.hidden-box{width:133px;position:absolute;display:none;background:#315565 url(images/sj2.png) no-repeat  top center;top:70px;filter:alpha(opacity=80); -moz-opacity:0.8; opacity:0.8;}
+.hidden-box>ul li{ list-style-type:none;color:#fff;cursor:pointer; padding-top:12px;padding-bottom:15px}
+.hidden-box>ul li { line-height:30px; height:30px; font-weight:500}
+.hidden-box>ul li a{ color:#fff;}
+.hidden-box li:hover{background:#643519;color:#fff}
+
+/*隐藏盒子位置设置*/
+.hidden-loc-index{left:284px}
+.hidden-loc-us{left:417px}
+.hidden-loc-info{left:552px}
+.box04{left:685px}
+
+        .auto-style1 {
+            width: 100%;
+            height: 756px;
+            background-color: #F9E9CB;
+        }
+        .auto-style2 {
+            width: 204px;
+            text-align: center;
+        }
+        #TextArea1 {
+            height: 482px;
+            width: 248px;
+        }
+        .auto-style3 {
+            width: 97%;
+            height: 586px;
+        }
+        .auto-style4 {
+            height: 99px;
+            font-size:30px;
+            background-image:url("http://www.xvqchinese.com/images/%E7%AB%B9%E7%AE%80.jpg")
+        }
+        
+    ul,li{margin:0 0 0 0px;
+padding:0;list-style-type:none;
+        }  
+
+    ul li{ line-height:25px;list-style-type:none;}  
+
+    #mybox{  
+
+        overflow:hidden;  
+
+        background:#CCC;  
+
+        height:450px;  
+
+        width:200px;  
+		text-align: center;
+		overflow-x:hidden;
+		overflow-y: auto;
+		 padding-top: 30px;
+	
+
+    }
+    #mybox li a:hover { color:red; }  
+
+    .up ,.down{
+	background: #63F;
+	width: 100px;
+	float: left;
+	text-align: center;
+	overflow-x: hidden;
+	overflow-y: auto;
+}  
+
+        .auto-style5 {
+            font-size: x-large;
+        }
+        .auto-style6 {
+            font-size: medium;
+        }
+
+        </style>
+
+    <script type="text/javascript" src="js/jquery-1.3.2.min.js"></script>  
+
+</script>  
+</head>
+<body style="height: 1089px; text-align: center;">
+
+    <div style="height: 201px; width: 100%;">
+        <img alt="" src="images/gxjd.jpg" style="height: 200px; width: 100%" /></div>
+       
+     
+    <div class="head-left"><a href="qianziwen.html#"><img src="images/logo1.jpg" alt="" /></a><a href="qianziwen.html#"><img src="images/logo.png" alt="" /></a></div> 
+
+    
+   <div class="nav"> 
+      <!--导航条-->
+      <ul class="nav-main">
+        <li><a href="index.html" style="color:#00ff31">网站首页</a></li>
+        <li id="li-1">四书五经<span></span></li>
+        <li id="li-2">诸子百家<span></span></li>
+        <li id="li-3">诗词歌赋<span></span></li>
+        <li id="li-4">联系我们<span></span></li>
+      </ul>
+      <!--隐藏盒子-->
+      <div id="box-1" class="hidden-box hidden-loc-index">
+        <ul>
+          <li><a href="daodejing.html" style="color:#FFF">道德经</a></li>
+          <li><a href="dizigui.html" style="color:#FFF">弟子规</a></li>
+        
+        </ul>
+      </div>
+      <div id="box-2" class="hidden-box hidden-loc-us">
+        <ul>
+          
+        </ul>
+      </div>
+      <div id="box-3" class="hidden-box hidden-loc-info">
+        <ul>
+            <li><a href="qianjiashi.html" style="color:#FFF">千家诗</a></li>
+            <li><a href="qianziwen.html" style="color:#FFF">千字文</a></li>
+        </ul>
+      </div>
+      <div id="box-4" class="hidden-box hidden-loc-info box04">
+        <ul>
+        <li><a href="contact.htm">联系我们</a></li>
+          <li><a href="aboutus.htm">关于我们</a></li>
+        </ul>
+      </div>
+    </div>
+     <script type="text/javascript" src="js/main.js"></script> 
+
+    <table class="auto-style1">
+        <tr>
+            <td class="auto-style2">
+                <div style="height: 748px; width: 212px">
+                    <table class="auto-style3">
+                        <tr>
+                            <td class="auto-style4">章节目录</td>
+                        </tr>
+                        <tr>
+                            <td>
+                                <div id="mybox">  
+
+    <ul>  
+         <script type="text/javascript">
+             function cha(i) {
+                 var id = i + "zhang";
+                 var text = document.getElementById(id).innerHTML;
+                 neirong.innerHTML = text;
+
+             }
+         </script>
+        <li><a href="javascript:cha(1)">第一章</a></li>
+        <li><a href="javascript:cha(2)">第二章</a></li>
+        <li><a href="javascript:cha(3)">第三章</a></li>
+         <li><a href="javascript:cha(4)">第四章</a></li>
+         <li><a href="javascript:cha(5)">第五章</a></li>
+         <li><a href="javascript:cha(6)">第六章</a></li>
+         <li><a href="javascript:cha(7)">第七章</a></li>
+         <li><a href="javascript:cha(8)">第八章</a></li>
+         <li><a href="javascript:cha(9)">第九章</a></li>
+         <li><a href="javascript:cha(10)">第十章</a></li>
+         <li><a href="javascript:cha(11)">第十一章</a></li>
+         <li><a href="javascript:cha(12)">第十二章</a></li>
+         <li><a href="javascript:cha(13)">第十三章</a></li>       
+  </ul>  
+
+</div>  
+
+                            </td>
+                        </tr>
+                    </table>
+                </div>
+            </td>
+            <td>
+                <div style="height: 741px">
+                    <div style="height: 52px; margin-top: 12px"><span class="auto-style5">《千字文》</span><br class="auto-style5" />
+                        <span class="auto-style6">——李朋书编辑</span><hr/></div>
+                    <div id="neirong" style="height: 678px; margin-top: 28px;font-size:20px;text-align:center; ">注：鼎氏国学经典系列均采用鼎氏输入法标调方法表示声调<br/>对于该标调方法不了解的朋友，可以在网络课堂的鼎氏汉语入门必学了解<br/>
+                        <a href="studyhome.html" style="color:red;">网络课堂直通车</a>
+                    </div>
+                </div>
+                <div id="1zhang"style="display:none">
+天地玄黄 (tian diq xuanx huangx)，宇宙洪荒(yuv zhouq hongx huang)<br/>
+<br/>
+日月盈昃 (riq yueq yingx zeq)，辰宿列张 (chenx xiuv lieq zhang)<br/>
+<br/>
+寒来暑往 (hanx laix shuv wangv)，秋收冬藏 (qiu shou dong cangx)<br/>
+<br/>
+闰余成岁 (runq yux chengx suiq)，律吕调阳 (lvq lvv tiaox yangx)<br/>
+<br/>
+云腾致雨 (yunx tengx zhiq yuv)，露结为霜 (luq jiex weix shuang)<br/>
+<br/>
+金生丽水 (jin sheng liq shuiv)，玉出昆冈 (yuq chu kun gang)。<br/>  
+<br/>
+剑号巨阙 (jianq haoq juq queq)，珠称夜光 (zhu cheng yeq guang)。<br/>     
+<br/>
+果珍李柰 (guov zhen liv naiq)，菜重芥姜 (caiq zhongq jieq jiang)。<br/>
+<br/>
+海咸河淡 (haiv xianx hex danq)，鳞潜羽翔 (linx qianx yuv xiangx)。<br/>    
+<br/>
+龙师火帝 (longx shi huov diq)，鸟官人皇(niaov guan renx huangx)。<br/>     
+                 </div>
+                <div id="2zhang"style="display:none">
+始制文字 (shiv zhiq wenx ziq)，乃服衣裳 (naiv fux yi shang)。<br/>
+<br/>      
+推位让国 (tui weiq rangq guox)，有虞陶唐 (youv yux taox tangx)。<br/>
+<br/>    
+吊民伐罪 (diaoq minx fax zuiq)，周发殷汤 (zhou fa yin tang)。<br/>
+<br/>
+坐朝问道(zuoq chaox wenq daoq)，垂拱平章(chuix gongv pingx zhang)。<br/>
+<br/>  
+爱育黎首 (aiq yuq lix shouv)，臣伏戎羌 (chenx fux rongx qiang)。<br/>
+<br/>       
+遐迩一体 (xiax erv yi  tiv)，率宾归王 (shuaiq bin gui wangx)。<br/>
+<br/>         
+鸣凤在竹(mingx fengq zaiq zhux)，白驹食场 (baix ju shix changv)。<br/>
+<br/>
+化被草木 (huaq beiq caov muq)，赖及万方 (laiq jix wanq fang)。<br/>
+<br/>     
+盖此身发 (gaiq civ shen faq)，四大五常 (siq daq wuv changx)。<br/>
+<br/>      
+恭惟鞠养 (gong weix ju yangv)，岂敢毁伤 (qiv ganv huiv shang)。    
+
+                 </div>
+                <div id="3zhang"style="display:none">
+女慕贞洁 (nvv muq zhen jiex)，男效才良 (nanx xiaoq caix liangx)。<br/>      
+<br/>
+知过必改 (zhi guoq biq gaiv)，得能莫忘 (dex nengx moq wangq)。<br/>       
+<br/>
+罔谈彼短 (wangv tanx biv duanv)，靡恃己长 (mix shiq jiv changx)。<br/>    
+<br/>
+信使可覆 (xinq shiv kev fuq)，器欲难量 (qiq yuq nanx liangx)。<br/>        
+<br/>
+墨悲丝染 (moq bei si ranv)，诗赞羔羊 (shi zanq gao yangx)。<br/>       
+<br/>
+景行维贤(jingv xingx weix xianx)，克念作圣(keq nianq zuoq shengq)。<br/>   
+<br/>
+德建名立 (dex jianq mingx liq)，形端表正(xingx duan biaov zhengq)。<br/>      
+<br/>
+空谷传声(kong guv chuanx sheng)，虚堂习听 (xu tangx xix ting)。<br/> 
+<br/>
+祸因恶积 (huoq yin eq jix)，福缘善庆 (fux yuanx shanq qingq)。<br/>         
+<br/>
+尺璧非宝 (chiv biq fei baov)，寸阴是竞 (cunq yin shiq jingq)。       
+
+
+                 </div>
+                 <div id="4zhang"style="display:none">
+资父事君 (zi fuq shiq jun)，曰严与敬 (yue yanx yuv jingq)。<br/>          
+<br/> 
+孝当竭力 (xiaoq dang jiex liq)，忠则尽命 (zhong zex jinq mingq)。<br/>       
+<br/> 
+临深履薄 (linx shen lvv baox)，夙兴温凊 (suq xing wen qingq)。<br/>       
+<br/> 
+似兰斯馨 (siq lanx si xin)，如松之盛 (rux song zhi shengq)。<br/>          
+<br/> 
+川流不息 (chuan liux buq xi)，渊澄取映(yuan chengx quv yingq)。<br/>       
+<br/> 
+容止若思 (rongx zhiv ruoq si)，言辞安定 (yanx cix an dingq)。<br/>       
+<br/> 
+笃初诚美 (duv chu chengx meiv)，慎终宜令 (shenq zhong yiq lingq)。<br/>     
+<br/> 
+荣业所基 (rongx yeq suov ji)，籍甚无竟 (jix shenq wux jingq)。<br/>       
+<br/> 
+学优登仕 (xuex you deng shiq )，摄职从政(sheq zhiv congx zhengq)。<br/>  
+<br/> 
+存以甘棠 (cunx yiv gan tangx)，去而益咏 (quq erx yiq yongv)。<br/>  
+
+
+                 </div>
+                 <div id="5zhang"style="display:none">
+乐殊贵贱 (leq shu guiq jianq)，礼别尊卑 (liv biex zun bei)。<br/>  
+<br/> 
+上和下睦 (shangq hex xiaq muq)，夫唱妇随 (fu changq fuq suix)。<br/>  
+<br/> 
+外受傅训 (waiq shouq fuq xunq)，入奉母仪 (ruq fengv muv yix)。<br/>  
+<br/> 
+诸姑伯叔 (zhu gu box shu)，犹子比儿 (you ziv biv erx)。<br/>  
+<br/> 
+孔怀兄弟 (kongv huaix xiong diq)，同气连枝 (tongx qiq lianx zhi)。<br/>  
+<br/> 
+交友投分 (jiao youv toux fen)，切磨箴规 (qie moq zhen gui)。<br/>  
+<br/> 
+仁慈隐恻 (renx cix yinv ceq)，造次弗离 (zaoq ciq fux lix)。<br/>  
+<br/> 
+节义廉退 (jiex yiq lianx tuiq)，颠沛匪亏 (dian peiq feiv kui)。<br/> 
+<br/> 
+性静情逸 (xingq jingq qingx yiq)，心动神疲 (xin dongq shenx pix)。<br/> 
+<br/> 
+守真志满 (shouv zhen zhiq manv)，逐物意移 (zhux wuq yiq yix)。<br/> 
+
+                 </div>
+                <div id="6zhang"style="display:none">
+坚持雅操 (jian chix yav cao)，好爵自縻 (haov juex ziq mix)。<br/>
+<br/>
+都邑华夏 (du yiq huax xiaq)，东西二京 (dong xi erq jing)。<br/>
+<br/>
+背邙面洛(beiq mangx mianq luoq)，浮渭据泾 (fux weiq juq jing)。<br/>
+<br/>
+宫殿盘郁 (gong dianq panx yuq)，楼观飞惊 (loux guan fei jing)。<br/>
+<br/>
+图写禽兽 (tux xiev qinx shouq)，画彩仙灵 (huaq caiv xian lingx)。<br/>
+<br/>
+丙舍旁启 (bingv sheq pangx qiv)，甲帐对楹 (jiax zhang duiq yingx)。<br/>
+<br/>
+肆筵设席 (siq yanx sheq xix)，鼓瑟吹笙 (guv seq chui sheng)。<br/>
+<br/>
+升阶纳陛 (sheng jie naq biq)，弁转疑星 (bianq zhuanq yix xing)。<br/>
+<br/>
+右通广内(youq tong guangv neiq)，左达承明(zuov dax chengx mingx)。<br/>
+<br/>
+既集坟典 (jiq jix fenx dianv)，亦聚群英 (yiq juq qunx ying)。<br/>
+
+                    </div>  
+                 <div id="7zhang"style="display:none">
+杜稿钟隶 (duq gaov zhong liq)，漆书壁经 (qi shu biq jing)。<br/>
+<br/>
+府罗将相 (fuv luox jiangq xiangq)，路侠槐卿 (luq xiax huaix qing)。<br/>
+<br/>
+户封八县 (huq feng ba xianq)，家给千兵 (jia jiv qian bing)。<br/>
+<br/>
+高冠陪辇 (gao guan peix nianv )，驱毂振缨 (qu guv zhenq ying)。<br/>
+<br/>
+世禄侈富 (shiq luq chiv fuq )，车驾肥轻 (che jiaq feix qing)。<br/>
+<br/>
+策功茂实 (ceq gong maoq shix)，勒碑刻铭 (leq bei keq mingx)。<br/>
+<br/>
+盘溪伊尹 (panx xi yi yinv)，佐时阿衡 (zuov shix a hengx)。<br/>
+<br/>
+奄宅曲阜 (yanv zhaix qu fuq)，微旦孰营 (wei danq shux yingx)。<br/>
+<br/>
+桓公匡合 (huanx gong kuang hex)，济弱扶倾 (jiq ruoq fux qing)。<br/> 
+<br/>
+绮回汉惠 (qiv huix hanq huiq)，说感武丁 (yueq ganv wuv ding)。<br/> 
+
+
+                    </div> 
+                <div id="8zhang"style="display:none"> 
+俊义密勿 (junq yiq miq wuq)，多士实宁 (duo shiq shix ningx)。<br/>
+<br/>
+晋楚更霸 (jinq chuv geng baq)，赵魏困横(zhaoq weiq kunq hengx)。<br/> 
+<br/>
+假途灭虢 (jiav tux mieq guox)，践土会盟 (jianv tuv huiq mengx)。 <br/>
+<br/>
+何遵约法 (hex zun yue fav)，韩弊烦刑 (hanx biq fanx xingx)。<br/> 
+<br/>
+起翦颇牧 (qiv jianv po muq)，用军最精 (yongq jun zuiq jing)。<br/> 
+<br/>
+宣威沙漠 (xuan wei sha moq)，驰誉丹青 (chix yuq dan qing)。<br/> 
+<br/>
+九州禹迹 (jiuv zhou yuv jiq)，百郡秦并 (baiv junq qinx bingq)。<br/> 
+<br/>
+岳宗泰岱 (yueq zong taiq daiq)， 禅主云亭 (chanx zhuv yunx tingx)。<br/>
+<br/>
+雁门紫塞 (yanq menx ziv saiq)，鸡田赤诚 (ji tianx chiq chengx)。<br/> 
+<br/>
+昆池碣石 (kun chix jiex shix)， 钜野洞庭 (juq yev dongq tingx)。<br/>
+
+
+</div>
+                <div id="9zhang"style="display:none">
+旷远绵邈 (kuangq yuanv mianx miaov)，岩岫杳冥 (yanx xiuq yaov mingx)。<br/> 
+<br/>
+治本于农 (zhiq benv yux nongx)，务兹稼穑 (wuq zi jiaq seq)。<br/> 
+<br/>
+俶载南亩 (chuq zaiv nanx muv)，我艺黍稷 (wov yiq shuv jiq)。<br/> 
+<br/>
+税熟贡新 (shuiq shux gongq xin)，劝赏黜陟(quanq shangv chuq zhiq)。<br/>
+<br/>
+孟轲敦素 (mengq ke dun suq)，史鱼秉直 (shiv yux bingv zhix)。<br/> 
+<br/>
+庶几中庸 (shuq jiv zhong yong)，劳谦谨敕 (laox qiāan jinv chiq)。<br/> 
+<br/>
+聆音察理 (lingx yin chax liv)，鉴貌辨色 (jianq maoq bianq seq)。<br/> 
+<br/>
+贻厥嘉猷 (yix juex jia youv)，勉其祗植 (mianv qix zhi zhix)。<br/> 
+<br/>
+省躬讥诫 (xingv gong ji jieq)， 宠增抗极 (chongv zeng kangq jix)。<br/>
+<br/>
+殆辱近耻 (daiq ruv jinq chiv)，林皋幸即 (linx gao xingq jix)。<br/> 
+
+
+</div>
+                    <div id="10zhang"style="display:none">
+两疏见机 (liangv shu jianq ji)，解组谁逼 (jieq zuv shuix bi)。<br/> 
+<br/>
+索居闲处 (suov ju xianx chuq)，沉默寂寥 (chenx moq jiq liaoq)。<br/> 
+<br/>
+求古寻论 (qiux guv xunx lunq)，散虑逍遥 (sanv lvq xiao yaox)。<br/> 
+<br/>
+欣奏累遣 (xin zouq leiv qianv)，戚谢欢招 (qi xieq huan zhao)。<br/> 
+<br/>
+渠荷的历 (qux hex de liq)，园莽抽条(yuanx mangv chou tiaox)。<br/> 
+<br/>
+枇杷晚翠 (pix pax wanv cuiq)，梧桐蚤凋 (wux tongx zaov diao)。<br/>
+<br/>
+陈根委翳 (chenx gen weiv yiq)，落叶飘摇 (luoq yeq piao yaox)。<br/> 
+<br/>
+游鹍独运 (youx kun dux yunq)，凌摩绛霄 (língmójiàngxiāo)。<br/> 
+<br/>
+耽读玩市 (dan dux wanx shiq)，寓目囊箱 (yuq muq nangx xiang)。<br/> 
+<br/>
+易輶攸畏 (yiq youv you weiq)，属耳垣墙 (zhuv erv yuanx qiangx)。<br/> 
+
+
+</div>
+                <div id="11zhang"style="display:none">
+具膳餐饭 (juq shanq can fanq)，适口充肠(shiq kouv chong changx)。<br/>  
+<br/> 
+饱饫烹宰 (baov yuq peng zaiv)，饥厌糟糠 (ji yanq zao kang)。<br/>  
+<br/> 
+亲戚故旧 (qin qiq guq jiuq)，老少异粮 (laov shaoq yiq liangx)。<br/>  
+<br/> 
+妾御绩纺 (qieq yuq jiq fangv)，侍巾帷房 (shiq jin weix fangx)。<br/>  
+<br/> 
+纨扇圆洁(wanx shanq yuanx jiex)，银烛炜煌(yinx zhux weiv huangx)。<br/>  
+<br/> 
+昼眠夕寐 (zhouq mianx xi meiq)，蓝笋象床(lanx sunv xiangq chuangx)。<br/>  
+<br/> 
+弦歌酒宴 (xianx ge jiuv yanq)，接杯举殇 (jiex bei juv shang)。<br/>  
+<br/> 
+矫手顿足 (jiaov shouv dunq zux)，悦豫且康 (yueq yuq qiev kang)。<br/>  
+<br/> 
+嫡后嗣续 (dix houq siq xuq)， 祭祀烝尝 (jiq siq zheng changx)。<br/> 
+<br/> 
+稽颡再拜 (ji sangv zaiq baiq)，悚惧恐惶 (songv juq kongv huangx)。<br/>  
+
+
+</div>
+                <div id="12zhang"style="display:none">
+笺牒简要 (jian diex jianv yaoq)，顾答审详 (guq dax shenv xiangx)。<br/> 
+<br/>
+骸垢想浴 (haiq gouq xiangv yuq)，执热愿凉 (zhix req yuanq liangx)。<br/> 
+<br/>
+驴骡犊特 (lvx luox dux teq)，骇跃超骧 (haiq yueq chao xiang)。<br/> 
+<br/>
+诛斩贼盗 (zhu zhanv zeix daoq)，捕获叛亡 (puv huoq panq wangx)。<br/> 
+<br/>
+布射僚丸 (buq sheq liaox wanx)，嵇琴阮箫 (ji qinx ruanv xiao)。<br/> 
+<br/>
+恬笔伦纸 (tianx biv lunx zhiv)，钧巧任钓 (jun qiaov renq diaoq)。<br/> 
+<br/>
+释纷利俗 (shiq fen liq sux)，并皆佳妙 (bingq jie jia miaoiq)。<br/> 
+<br/>
+毛施淑姿 (maox shi shu zi)，工颦妍笑 (gong pin yanx xiaoq)。<br/> 
+<br/>
+年矢每催 (nianx shiv meiv cui)，曦晖朗曜 (xi hui langv yaoq)。<br/> 
+<br/>
+璇玑悬斡 (xuanx ji xuanx woq)，晦魄环照 (huiq poq huanx zhaoq)。<br/> 
+
+
+</div>
+                <div id="13zhang"style="display:none">
+指薪修祜 (zhiv xin xiu huq)，永绥吉劭 (yongv suix jix shaoq)。<br/>
+<br/>
+矩步引领 (jùbùyǐnlǐng)，俯仰廊庙 (fǔyǎnglángmiào)。<br/> 
+<br/>
+束带矜庄 (shuq daiq jin zhuang)，徘徊瞻眺 (paix huaix zhan tiaoq)。<br/> 
+<br/>
+孤陋寡闻 (gu louq guav wenx)，愚蒙等诮(yux mengx dengv qiaoq)。<br/> 
+
+
+</div>
+               
+            </td>
+        </tr>
+    </table>
+
+
+     <style>
+ 	.youxjgg{position: fixed;right: 0px;bottom: 0px; text-align:right}
+ </style>
+<div class="youxjgg" style="width:50%"><img src="images/yhh.png" style="width:50%" /></div>
+<div style="display:none">
+<script type="text/javascript">var cnzz_protocol = (("https:" == document.location.protocol) ? " https://" : " http://");document.write(unescape("%3Cspan id='cnzz_stat_icon_1259432543'%3E%3C/span%3E%3Cscript src='" + cnzz_protocol + "s11.cnzz.com/z_stat.php%3Fid%3D1259432543' type='text/javascript'%3E%3C/script%3E"));</script>
+</div>
+</body>
+</html>

@@ -1,0 +1,241 @@
+* {
+	padding: 0px;
+	margin: 0px;
+}
+html {
+	background:#FFF;
+}
+body {
+	font: 12px Verdana, Arial, Tahoma;
+	text-align: center;
+	background-color: #FFFFFF;
+	color: #FFF;
+}
+img {
+	border:none;
+}
+a {
+	color:#256EB1;
+	text-decoration:none;
+}
+a:hover {
+	color:#ba2636;
+	text-decoration:underline;
+}
+ul {
+	list-style:none;
+}
+input, select, button {
+	font:12px Verdana, Arial, Tahoma;
+	vertical-align:middle;
+}
+.center {
+	margin:0px auto;
+}
+.clear {
+	overflow:hidden;
+}
+#wrapper {
+	width:100%;
+}
+/*header */
+#headerOut {
+	width:100%;
+	border-bottom: 1px solid #E2EFF5;
+}
+#header {
+	width:978px;
+	height:115px;
+	margin:0 auto;
+}
+#logo {
+	float:left;
+	margin: 16px 0 0 21px;
+}
+#logo a {
+	display: block;
+	height: 81px;
+	overflow: hidden;
+	width: 249px;
+}
+#loginBox {
+	float:left;
+	margin:20px;
+}
+
+#nav li a{
+	display:inline-block;
+	 padding:0 20px; 
+	 height:60px; 
+	 line-height:60px;
+      color:#FFF; 
+	  font-family:"\5FAE\8F6F\96C5\9ED1";
+	   font-size:20px; text-align:center
+	  
+	} 
+	
+#nav li a:hover{
+	 text-decoration: none!important;
+	background:#0CF
+	}/*设置鼠标滑过或悬停时变化的背景颜色*/ 
+#nav li{
+width:978px;
+height:60px;
+background:#099056;/*为了便于查看区域范围大小，故而加个背景色*/
+margin:0 auto;/*水平居中*/
+margin-top:0px;/*顶部30px*/
+list-style-type:none;
+}
+
+ #main {
+	width: 978px;
+	height: 880px;
+	margin: 8px auto;
+}
+#picBox {
+	width: 978px;
+	height: 370px;
+	/*background-image: url(shouye.jpg);*/
+}
+#channelBox {
+	width: 710px;
+	height: 160px;
+	background: url(images/menu_index.jpg) no-repeat scroll 0 0 transparent;
+	margin:0 auto;
+}
+#channelBox li {
+	float:left;
+	width:170px;
+	height:150px;
+	margin-left:6px;
+}
+#channelBox li a {
+	width:160px;
+	height:130px;
+	display:block;
+	text-indent:-999px;
+}
+/*main */
+ /*footer */
+ #footer {
+	width:100%;
+	border-top: 1px solid #C1D5DC;
+	padding-top:15px;
+	color:#666;
+}
+#footerIn {
+	margin: 0 auto;
+	position: relative;
+	width: 872px;
+	text-align: center;
+	letter-spacing: normal;
+	left: 10px;
+}
+#footerIn p {
+	margin-top: 10px;
+	color: #36F;
+}
+
+#slider-wrapper {
+	/*    background: url("../images/slider.png") no-repeat scroll 0 0 transparent;*/
+	height: 370px;
+	width: auto;
+}
+
+
+
+#slider img {
+	position:absolute;
+	top:0px;
+	left:0px;
+	display:none;
+}
+#slider a {
+	border: 0;
+	display: none;
+}
+
+.nivo-controlNav {
+	position:absolute;
+	left:260px;
+	bottom:0px;
+}
+.nivo-controlNav a {
+	display:block;
+	width:22px;
+	height:22px;
+	background:url(images/bullets.png) no-repeat;
+	text-indent:-9999px;
+	border:0;
+	margin-right:3px;
+	float:left;
+}
+.nivo-controlNav a.active {
+	background-position:0 -22px;
+}
+
+.nivo-directionNav a {
+	display:block;
+	width:30px;
+	height:30px;
+	background:url(images/arrows.png) no-repeat;
+	text-indent:-9999px;
+	border:0;
+}
+a.nivo-nextNav {
+	background-position:-30px 0;
+	right:15px;
+}
+a.nivo-prevNav {
+	left:15px;
+}
+
+.nivo-caption {
+    text-shadow:none;
+    font-family: Helvetica, Arial, sans-serif;
+}
+.nivo-caption a { 
+    color:#efe9d1;
+    text-decoration:underline;
+}
+/*登陆框*/
+.loginBox {
+    display: inline;
+    float: right;
+    margin-right: 9px;
+    width: 460px;
+	position:relative;
+	margin:30px 0 0 0;
+}
+.actLogin{
+	position: absolute;
+	right: 0px;
+	top: 4px;
+	width: 100px;
+	
+}
+.us_Submit{background:url(images/us_Submit.gif) no-repeat -256px -102px; 
+	height:42px; width:47px;
+}
+html body.index div#main.clear div#channelBox ul li a.entext{ height:26px; line-height:26px;}
+.index #main div table tr td {
+	text-align: center;
+}
+.index #main div table tr td table {
+	text-align: left;
+	height: auto;
+}
+.index #main div table tr td table tr td {
+	font-size: 16px;
+	text-align: left;
+}
+.index #main #content table tr td table tr th {
+	font-size: 18px;
+	font-weight: bold;
+}
+.index #main #content table tr td table tr td {
+	font-family: Verdana, Geneva, sans-serif;
+}
+.index #main #content table tr td table tr th {
+	font-family: Verdana, Geneva, sans-serif;
+}
